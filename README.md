@@ -1,0 +1,1 @@
+# clipboard-to-whatsapp-or-ntfy
